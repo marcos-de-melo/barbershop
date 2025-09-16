@@ -2,7 +2,7 @@ CREATE DATABASE dbbarbershop;
 USE dbbarbershop;
 
 CREATE TABLE tbbarbearias (
-  idBarbearia int(11) NOT NULL,
+  idBarbearia int(11) NOT NULL PRIMARY KEY AUTO_INCREMENT,
   nomeBarbearia varchar(100) DEFAULT NULL,
   enderecoBarbearia varchar(100) DEFAULT NULL,
   telefoneBarbearia varchar(45) DEFAULT NULL,
